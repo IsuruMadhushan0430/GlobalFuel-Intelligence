@@ -1,0 +1,36 @@
+# Data processing
+numpy
+pandas
+polars
+pyarrow
+
+# Data validation
+pandera
+
+# Data collection
+requests
+httpx
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# API
+fastapi
+uvicorn[standard]
+
+# Research and notebooks
+jupyterlab
+ipykernel
+
+# Visualization
+matplotlib
+plotly
+
+# Testing
+pytest

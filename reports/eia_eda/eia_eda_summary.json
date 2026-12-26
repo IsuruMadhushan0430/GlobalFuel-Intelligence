@@ -1,0 +1,64 @@
+{
+  "source_dataset": "D:\\projects\\GlobalFuel-Intelligence\\data\\processed\\eia_daily_crude_spot_prices.parquet",
+  "total_observations": 20368,
+  "benchmarks": [
+    "Brent",
+    "WTI"
+  ],
+  "return_method": "Simple percentage change between consecutive observations; only positive current and previous prices are eligible.",
+  "volatility_method": "Rolling standard deviation of valid observation returns, using 30- and 90-observation windows.",
+  "comparison": {
+    "shared_observation_dates": 9878,
+    "price_level_correlation": 0.9908362473048875,
+    "paired_return_observations": 9875,
+    "daily_return_correlation": 0.621185596066894,
+    "mean_brent_wti_spread": 1.812172504555578,
+    "median_brent_wti_spread": -0.6000000000000014,
+    "minimum_spread": -22.179999999999993,
+    "maximum_spread": 54.339999999999996
+  },
+  "descriptive_statistics": [
+    {
+      "benchmark": "Brent",
+      "observations": 10048,
+      "first_date": "1987-05-20 00:00:00",
+      "last_date": "2026-12-22 00:00:00",
+      "mean_price": 51.87311405254778,
+      "median_price": 47.09,
+      "std_price": 33.06343692747746,
+      "minimum_price": 9.1,
+      "maximum_price": 143.95,
+      "price_1st_percentile": 11.6047,
+      "price_99th_percentile": 124.66710000000005,
+      "negative_price_count": 0,
+      "zero_price_count": 0,
+      "valid_return_observations": 10047,
+      "mean_return_pct": 0.04882231078139173,
+      "median_return_pct": 0.03668042182485287,
+      "std_return_pct": 2.5493232598939577,
+      "maximum_return_pct": 50.986842105263165,
+      "minimum_return_pct": -47.46543778801844
+    },
+    {
+      "benchmark": "WTI",
+      "observations": 10320,
+      "first_date": "1986-01-02 00:00:00",
+      "last_date": "2026-12-22 00:00:00",
+      "mean_price": 48.957902131782944,
+      "median_price": 44.53,
+      "std_price": 29.742885957682223,
+      "minimum_price": -36.98,
+      "maximum_price": 145.31,
+      "price_1st_percentile": 12.511899999999999,
+      "price_99th_percentile": 114.94669999999996,
+      "negative_price_count": 1,
+      "zero_price_count": 0,
+      "valid_return_observations": 10317,
+      "mean_return_pct": 0.05552977545908217,
+      "median_return_pct": 0.07395355716610652,
+      "std_return_pct": 2.7224655396958855,
+      "maximum_return_pct": 53.08641975308643,
+      "minimum_return_pct": -33.395348837209305
+    }
+  ]
+}
