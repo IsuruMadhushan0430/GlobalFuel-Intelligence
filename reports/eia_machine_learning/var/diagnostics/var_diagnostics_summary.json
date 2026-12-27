@@ -1,0 +1,28 @@
+{
+    "model": "VAR(1)",
+    "training_observations": 6913,
+    "training_end_date": "2015-01-15",
+    "stable": true,
+    "granger_causality": [
+        {
+            "causing": "WTI",
+            "caused": "Brent",
+            "f_statistic": 657.822486089172,
+            "p_value": 8.993309475879045e-142,
+            "significant_at_5_percent": true
+        },
+        {
+            "causing": "Brent",
+            "caused": "WTI",
+            "f_statistic": 0.015362630547063301,
+            "p_value": 0.9013597711027156,
+            "significant_at_5_percent": false
+        }
+    ],
+    "residual_whiteness": {
+        "statistic": 417.5452141006296,
+        "p_value": 1.7835220858486164e-66,
+        "passes_at_5_percent": false
+    },
+    "residual_correlation": 0.6507846478941456
+}

@@ -1,0 +1,8 @@
+{
+    "availability_lag_days": 1,
+    "availability_lag_type": "calendar_days",
+    "merge_method": "backward_asof",
+    "missing_observation_policy": "Carry forward latest valid observation; record source date and feature age.",
+    "vintage_policy": "Latest downloaded FRED historical values; not point-in-time vintage data.",
+    "warning": "Publication timestamps and historical data vintages have not yet been verified."
+}
